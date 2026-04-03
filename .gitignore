@@ -1,0 +1,13 @@
+node_modules/
+.env
+dist/
+.DS_Store
+ffmpeg-8.1/
+ffmpeg-8.1-essentials_build/
+backend/uploads/*.mp4
+backend/uploads/*.webm
+backend/uploads/*.mov
+backend/uploads/*.avi
+backend/uploads/*.ogg
+backend/uploads/*.mpeg
+backend/uploads/*.jpg

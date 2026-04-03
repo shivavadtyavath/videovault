@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1e1e2e; }
+::-webkit-scrollbar-thumb { background: #4f6ef7; border-radius: 3px; }
+
+/* Smooth transitions globally */
+* { transition-property: color, background-color, border-color, opacity; transition-duration: 150ms; }
+
+/* Video player custom styles */
+video::-webkit-media-controls { background: rgba(0,0,0,0.6); }
